@@ -1,7 +1,7 @@
 <div align="center">
   <img src="web/static/logo.svg" width="88" height="88" alt="Face Lab">
   <h1>Face Lab</h1>
-  <p><strong>Увидеть лицо. Понять предсказание.</strong></p>
+  <p><strong>Распознавание лиц на локальных изображениях</strong></p>
   <p>Учебная лаборатория компьютерного зрения: от подготовки данных<br>и обучения ArcFace до локального API и наглядного результата.</p>
   <p>
     <a href="https://github.com/nickihysterics/Face-Lab/actions/workflows/ci.yml"><img src="https://github.com/nickihysterics/Face-Lab/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -14,6 +14,8 @@
 </div>
 
 ![Демонстрационный интерфейс Face Lab](docs/screenshots/desktop-demo.png)
+
+<p align="center"><a href="docs/architecture.md#проверка-изображения-перед-отправкой">Проверка изображения перед отправкой · схема и проверка</a></p>
 
 ## О проекте
 
