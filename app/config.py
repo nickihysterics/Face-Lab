@@ -16,4 +16,4 @@ MODELS_DIR = configured_path("MODELS_DIR", "models")
 REPORTS_DIR = configured_path("REPORTS_DIR", "reports")
 MAX_UPLOAD_BYTES = 8 * 1024 * 1024
 MAX_IMAGE_PIXELS = 16_000_000
-VERSION = "1.0.0"
+VERSION = "1.0.1"
