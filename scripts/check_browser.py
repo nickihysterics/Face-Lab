@@ -46,6 +46,18 @@ def check(base_url, screenshots):
             if screenshots and width == 390:
                 page.screenshot(path=str(screenshots / "mobile-demo.png"), full_page=True)
         page.set_viewport_size({"width": 1280, "height": 1000})
+        limit = 8 * 1024**2
+        for size in (limit - 1, limit):
+            page.locator("#imageFile").set_input_files(
+                {"name": "sample.png", "mimeType": "image/png", "buffer": bytes(size)}
+            )
+            expect(page.locator("#statusText")).to_have_text("Изображение выбрано")
+        page.locator("#imageFile").set_input_files(
+            {"name": "large.png", "mimeType": "image/png", "buffer": bytes(limit + 1)}
+        )
+        expect(page.locator("#errorBox")).to_contain_text("8 МБ")
+        expect(page.locator("#statusText")).to_have_text("Файл отклонён")
+        expect(page.locator("#fileName")).to_have_text("Файл ещё не выбран")
         buffer = io.BytesIO()
         Image.new("RGB", (64, 64), "#668877").save(buffer, format="PNG")
         page.locator("#imageFile").set_input_files(

@@ -33,13 +33,17 @@ function selectFile(file) {
   busy(false);
   clearResult();
   setError();
+  if (file && file.size > 8 * 1024 * 1024) {
+    selectedFile = null;
+    $('imageFile').value = '';
+    $('fileName').textContent = 'Файл ещё не выбран';
+    $('statusText').textContent = 'Файл отклонён';
+    setError('Выберите изображение не больше 8 МБ.');
+    return;
+  }
   selectedFile = file || null;
   $('fileName').textContent = file ? file.name : 'Файл ещё не выбран';
   $('statusText').textContent = file ? 'Изображение выбрано' : 'Рабочая область готова';
-  if (file && file.size > 8 * 1024 * 1024) {
-    selectedFile = null;
-    setError('Выберите изображение не больше 8 МБ.');
-  }
 }
 function showResult(data) {
   resultData = data;
