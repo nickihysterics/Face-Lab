@@ -10,3 +10,5 @@ reports
 dist
 .env
 .DS_Store
+
+.agents
