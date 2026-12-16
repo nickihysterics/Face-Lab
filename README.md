@@ -4,13 +4,13 @@
   <p><strong>Распознавание лиц на локальных изображениях</strong></p>
   <p>Учебная лаборатория компьютерного зрения: от подготовки данных<br>и обучения ArcFace до локального API и наглядного результата.</p>
   <p>
-    <a href="https://github.com/nickihysterics/Face-Lab/actions/workflows/ci.yml"><img src="https://github.com/nickihysterics/Face-Lab/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-    <a href="https://github.com/nickihysterics/Face-Lab/releases/latest"><img src="https://img.shields.io/github/v/release/nickihysterics/Face-Lab?color=244c3b" alt="Release"></a>
+    <a href="https://github.com/nickihysterics/face-lab/actions/workflows/ci.yml"><img src="https://github.com/nickihysterics/face-lab/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+    <a href="https://github.com/nickihysterics/face-lab/releases/latest"><img src="https://img.shields.io/github/v/release/nickihysterics/face-lab?color=244c3b" alt="Release"></a>
     <img src="https://img.shields.io/badge/Python-3.12-244c3b" alt="Python 3.12">
     <img src="https://img.shields.io/badge/FastAPI-local_API-244c3b" alt="FastAPI">
     <img src="https://img.shields.io/badge/status-educational-dbe7a6?labelColor=244c3b" alt="Educational project">
   </p>
-  <p><a href="#быстрый-старт">Запуск</a> · <a href="docs/demo.md">Сценарий демонстрации</a> · <a href="docs/training.md">Обучение</a> · <a href="docs/architecture.md">Архитектура и API</a> · <a href="https://github.com/nickihysterics/Face-Lab/releases">Релизы</a></p>
+  <p><a href="#быстрый-старт">Запуск</a> · <a href="docs/demo.md">Сценарий демонстрации</a> · <a href="docs/training.md">Обучение</a> · <a href="docs/architecture.md">Архитектура и API</a> · <a href="https://github.com/nickihysterics/face-lab/releases">Релизы</a></p>
 </div>
 
 ![Демонстрационный интерфейс Face Lab](docs/screenshots/desktop-demo.png)
@@ -51,8 +51,8 @@ Face Lab — учебно-демонстрационный проект, выр�
 Требуется **Python 3.12**. Команды выполняются из корня проекта.
 
 ```bash
-git clone https://github.com/nickihysterics/Face-Lab.git
-cd Face-Lab
+git clone https://github.com/nickihysterics/face-lab.git
+cd face-lab
 python -m venv .venv
 ```
 
